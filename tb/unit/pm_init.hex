@@ -1,0 +1,6 @@
+// prog_mem INIT_FILE test vector (used by tb_prog_mem): words 0,1 then 126,127
+F000
+1234
+@7E
+BEEF
+CAFE

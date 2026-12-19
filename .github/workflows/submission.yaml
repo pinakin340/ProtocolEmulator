@@ -1,0 +1,87 @@
+name: submission
+
+# Checks what the competition asks for beyond the Tiny Tapeout flow (gds.yaml, test.yaml, docs.yaml):
+# the required files, the assembler and its example programs, and the block and engine tests.
+# Artifacts: assembler (test log, assembled .hex and .lst of every program), rtl-tests (one log per test).
+on: [push, workflow_dispatch]
+
+jobs:
+  contents:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Required files and sections
+        shell: bash
+        run: |
+          bad=0
+          need() { if [[ -s "$1" ]]; then echo "ok       $1"; else echo "MISSING  $1"; bad=1; fi; }
+          for f in info.yaml LICENSE README.md docs/info.md \
+                   docs/02_architecture_spec.md docs/03_assembler.md docs/05_programming_guide.md \
+                   docs/06_verification_report.md docs/writeup.md tools/peasm.py tools/test_peasm.py \
+                   test/Makefile tb/run.sh tb/tb.f; do need "$f"; done
+          # every source file named in info.yaml exists, and the top module is defined
+          for f in $(sed -n '/source_files:/,/^[^ ]/p' info.yaml | grep -o '"[^"]*\.v"' | tr -d '"'); do need "src/$f"; done
+          top=$(sed -nE 's/^ *top_module: *"([^"]+)".*/\1/p' info.yaml)
+          [[ $top == tt_um_* ]] || { echo "top module $top does not start with tt_um_"; bad=1; }
+          grep -q "^module $top" src/*.v || { echo "module $top is not in src/"; bad=1; }
+          # the write-up must cover verification and the use of AI
+          for s in "Verification" "Use of AI"; do
+            grep -qiE "^#+ *$s" docs/writeup.md && echo "ok       writeup section: $s" \
+              || { echo "MISSING  writeup section: $s"; bad=1; }
+          done
+          ls firmware/*.pasm > /dev/null || { echo "MISSING  example programs"; bad=1; }
+          exit $bad
+
+  assembler:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Assembler unit tests
+        run: python -I tools/test_peasm.py -v 2>&1 | tee assembler_tests.log
+
+      - name: Assemble every example program
+        shell: bash
+        run: |
+          mkdir -p hex
+          for p in firmware/*.pasm; do
+            n=$(basename "$p" .pasm)
+            python -I tools/peasm.py "$p" --words 128 -o "hex/$n.hex" -l "hex/$n.lst"
+          done
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: assembler
+          path: |
+            assembler_tests.log
+            hex/
+
+  rtl_tests:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+
+      - name: Block and engine tests
+        run: JOBS=4 bash tb/run.sh 2>&1 | tee rtl_tests.log; exit ${PIPESTATUS[0]}
+        shell: bash
+        env:
+          PYTHON: python
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: rtl-tests
+          path: |
+            rtl_tests.log
+            tb/build/*/sim.log

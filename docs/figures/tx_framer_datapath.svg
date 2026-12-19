@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" font-family="Arial, Helvetica, sans-serif">
+<title>A word enters on the left and becomes levels on the lines; the phase counter says when.</title>
+<rect width="1000" height="330" fill="#fff"/>
+<rect x="96" y="110" width="130" height="80" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="161.0" y="145.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Slot</text>
+<text x="161.0" y="167.3" font-size="15" text-anchor="middle" fill="#111111">next frame</text>
+<rect x="270" y="110" width="210" height="80" rx="0" fill="#e4e4e4" stroke="#111111" stroke-width="1.5"/>
+<text x="375" y="142" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Active frame</text>
+<text x="375" y="168" font-size="15" text-anchor="middle" fill="#111111">start, data, parity, stop</text>
+<rect x="524" y="110" width="116" height="80" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="582.0" y="156.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Stuffing</text>
+<rect x="684" y="110" width="96" height="80" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="732.0" y="156.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">NRZI</text>
+<rect x="824" y="110" width="120" height="80" rx="0" fill="#e4e4e4" stroke="#111111" stroke-width="1.5"/>
+<text x="884.0" y="156.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Lines</text>
+<text x="4" y="156" font-size="17" text-anchor="start" fill="#111111">Engine</text>
+<polyline points="62,150 96,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="96.0,150.0 84.0,144.5 84.0,155.5" fill="#111111"/>
+<polyline points="226,150 270,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="270.0,150.0 258.0,144.5 258.0,155.5" fill="#111111"/>
+<polyline points="480,150 524,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="524.0,150.0 512.0,144.5 512.0,155.5" fill="#111111"/>
+<polyline points="640,150 684,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="684.0,150.0 672.0,144.5 672.0,155.5" fill="#111111"/>
+<polyline points="780,150 824,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="824.0,150.0 812.0,144.5 812.0,155.5" fill="#111111"/>
+<polyline points="944,150 994,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="994.0,150.0 982.0,144.5 982.0,155.5" fill="#111111"/>
+<rect x="318" y="10" width="114" height="54" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="375.0" y="42.95" font-size="17" text-anchor="middle" fill="#111111" font-weight="bold">CRC</text>
+<polyline points="375,64 375,110" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="375.0,110.0 380.5,98.0 369.5,98.0" fill="#111111"/>
+<polyline points="375,110 375,64" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="375.0,64.0 369.5,76.0 380.5,76.0" fill="#111111"/>
+<rect x="270" y="250" width="210" height="70" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="375.0" y="280.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Phase counter</text>
+<text x="375.0" y="302.3" font-size="15" text-anchor="middle" fill="#111111">0 to CELL − 1</text>
+<polyline points="100,285 270,285" fill="none" stroke="#b3261e" stroke-width="2.4"/>
+<polygon points="270.0,285.0 258.0,279.5 258.0,290.5" fill="#b3261e"/>
+<text x="4" y="291" font-size="17" text-anchor="start" fill="#b3261e">Baud tick</text>
+<polyline points="375,250 375,190" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="375.0,190.0 369.5,202.0 380.5,202.0" fill="#111111"/>
+<text x="387" y="228" font-size="15" text-anchor="start" fill="#666666">next bit</text>
+<polyline points="480,285 884,285 884,190" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="884.0,190.0 878.5,202.0 889.5,202.0" fill="#111111"/>
+<text x="680" y="275" font-size="15" text-anchor="middle" fill="#666666">when to change data and clock</text>
+</svg>

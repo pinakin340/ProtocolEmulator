@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Arial, Helvetica, sans-serif">
+<title>Two flops, half a clock apart, give a pin with an exact 50 % duty for an odd R.</title>
+<rect width="1000" height="300" fill="#fff"/>
+<text x="10" y="40" font-size="17" text-anchor="start" fill="#111111">clk</text>
+<polyline points="200,20 231.0,20 231.0,48 262.0,48 262.0,20 293.0,20 293.0,48 324.0,48 324.0,20 355.0,20 355.0,48 386.0,48 386.0,20 417.0,20 417.0,48 448.0,48 448.0,20 479.0,20 479.0,48 510.0,48 510.0,20 541.0,20 541.0,48 572.0,48 572.0,20 603.0,20 603.0,48 634.0,48 634.0,20 665.0,20 665.0,48 696.0,48 696.0,20 727.0,20 727.0,48 758.0,48 758.0,20 789.0,20 789.0,48 820.0,48 820.0,20 851.0,20 851.0,48 882.0,48 882.0,20 913.0,20 913.0,48 944.0,48" fill="none" stroke="#808080" stroke-width="2.6"/>
+<text x="10" y="90" font-size="17" text-anchor="start" fill="#111111">x16_tick</text>
+<polyline points="200,98 262,98 262,70 324,70 324,98 572,98 572,70 634,70 634,98 882,98 882,70 944,70" fill="none" stroke="#111111" stroke-width="2.6"/>
+<text x="10" y="140" font-size="17" text-anchor="start" fill="#111111">a</text>
+<polyline points="200,148 262,148 262,120 448,120 448,148 572,148 572,120 758,120 758,148 882,148 882,120 944,120" fill="none" stroke="#111111" stroke-width="2.6"/>
+<text x="10" y="190" font-size="17" text-anchor="start" fill="#111111">b</text>
+<polyline points="200,198 293.0,198 293.0,170 479.0,170 479.0,198 603.0,198 603.0,170 789.0,170 789.0,198 913.0,198 913.0,170 944.0,170" fill="none" stroke="#111111" stroke-width="2.6"/>
+<text x="10" y="240" font-size="17" text-anchor="start" fill="#b3261e">clk_x16 = a &amp; b</text>
+<polyline points="200,248 293.0,248 293.0,220 448.0,220 448.0,248 603.0,248 603.0,220 758.0,220 758.0,248 913.0,248 913.0,220 944.0,220" fill="none" stroke="#b3261e" stroke-width="2.6"/>
+<polyline points="293.0,290 448,290" fill="none" stroke="#b3261e" stroke-width="1.6"/>
+<polygon points="448.0,290.0 436.0,284.5 436.0,295.5" fill="#b3261e"/>
+<polyline points="448,290 293.0,290" fill="none" stroke="#b3261e" stroke-width="1.6"/>
+<polygon points="293.0,290.0 305.0,295.5 305.0,284.5" fill="#b3261e"/>
+<text x="370.5" y="281" font-size="17" text-anchor="middle" fill="#b3261e">2.5 clocks</text>
+<polyline points="448,290 603.0,290" fill="none" stroke="#b3261e" stroke-width="1.6"/>
+<polygon points="603.0,290.0 591.0,284.5 591.0,295.5" fill="#b3261e"/>
+<polyline points="603.0,290 448,290" fill="none" stroke="#b3261e" stroke-width="1.6"/>
+<polygon points="448.0,290.0 460.0,295.5 460.0,284.5" fill="#b3261e"/>
+<text x="525.5" y="281" font-size="17" text-anchor="middle" fill="#b3261e">2.5 clocks</text>
+</svg>

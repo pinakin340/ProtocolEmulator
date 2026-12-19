@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="352" viewBox="0 0 1000 352" font-family="Arial, Helvetica, sans-serif">
+<title>The counter gives one tick every R clocks.</title>
+<rect width="1000" height="352" fill="#fff"/>
+<rect x="10" y="24" width="170" height="76" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="95.0" y="56.95" font-size="17" text-anchor="middle" fill="#111111" font-weight="bold">Baud register</text>
+<text x="95.0" y="78.95" font-size="15" text-anchor="middle" fill="#111111">R = 2 × BRGr + 1</text>
+<rect x="260" y="24" width="190" height="76" rx="0" fill="#e4e4e4" stroke="#111111" stroke-width="1.5"/>
+<text x="355.0" y="57.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Counter</text>
+<text x="355.0" y="79.3" font-size="15" text-anchor="middle" fill="#111111">0 to R − 1</text>
+<rect x="530" y="24" width="150" height="76" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="605.0" y="67.95" font-size="17" text-anchor="middle" fill="#111111" font-weight="bold">Last count?</text>
+<polyline points="180,62 260,62" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="260.0,62.0 248.0,56.5 248.0,67.5" fill="#111111"/>
+<polyline points="450,62 530,62" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="530.0,62.0 518.0,56.5 518.0,67.5" fill="#111111"/>
+<polyline points="605,100 605,132 355,132 355,100" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="355.0,100.0 349.5,112.0 360.5,112.0" fill="#111111"/>
+<text x="480" y="124" font-size="15" text-anchor="middle" fill="#666666">start again</text>
+<polyline points="680,48 790,48" fill="none" stroke="#b3261e" stroke-width="2.4"/>
+<polygon points="790.0,48.0 778.0,42.5 778.0,53.5" fill="#b3261e"/>
+<text x="802" y="54" font-size="18" text-anchor="start" fill="#b3261e">tick, for all timing</text>
+<polyline points="720,76 790,76" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="790.0,76.0 778.0,70.5 778.0,81.5" fill="#111111"/>
+<polyline points="680,76 720,76" fill="none" stroke="#111111" stroke-width="1.8"/>
+<text x="802" y="82" font-size="18" text-anchor="start" fill="#111111">÷ 16 or 4, for clock pins</text>
+<polyline points="10,168 990,168" fill="none" stroke="#bbbbbb" stroke-width="1"/>
+<text x="10" y="216" font-size="17" text-anchor="start" fill="#111111">Clock</text>
+<polyline points="130,196 151.0,196 151.0,224 172.0,224 172.0,196 193.0,196 193.0,224 214.0,224 214.0,196 235.0,196 235.0,224 256.0,224 256.0,196 277.0,196 277.0,224 298.0,224 298.0,196 319.0,196 319.0,224 340.0,224 340.0,196 361.0,196 361.0,224 382.0,224 382.0,196 403.0,196 403.0,224 424.0,224 424.0,196 445.0,196 445.0,224 466.0,224 466.0,196 487.0,196 487.0,224 508.0,224 508.0,196 529.0,196 529.0,224 550.0,224 550.0,196 571.0,196 571.0,224 592.0,224 592.0,196 613.0,196 613.0,224 634.0,224 634.0,196 655.0,196 655.0,224 676.0,224 676.0,196 697.0,196 697.0,224 718.0,224 718.0,196 739.0,196 739.0,224 760.0,224 760.0,196 781.0,196 781.0,224 802.0,224 802.0,196 823.0,196 823.0,224 844.0,224 844.0,196 865.0,196 865.0,224 886.0,224 886.0,196 907.0,196 907.0,224 928.0,224 928.0,196 949.0,196 949.0,224 970.0,224" fill="none" stroke="#808080" stroke-width="2"/>
+<text x="10" y="276" font-size="17" text-anchor="start" fill="#111111">Tick</text>
+<polyline points="130,284 298,284 298,256 340,256 340,284 508,284 508,256 550,256 550,284 718,284 718,256 760,256 760,284 928,284 928,256 970,256" fill="none" stroke="#b3261e" stroke-width="2.6"/>
+<polyline points="340,326 550,326" fill="none" stroke="#111111" stroke-width="1.6"/>
+<polygon points="550.0,326.0 538.0,320.5 538.0,331.5" fill="#111111"/>
+<polyline points="550,326 340,326" fill="none" stroke="#111111" stroke-width="1.6"/>
+<polygon points="340.0,326.0 352.0,331.5 352.0,320.5" fill="#111111"/>
+<text x="445.0" y="317" font-size="17" text-anchor="middle" fill="#111111">R clocks (here 5)</text>
+</svg>

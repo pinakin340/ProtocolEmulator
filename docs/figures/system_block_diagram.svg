@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="452" viewBox="0 0 1000 452" font-family="Arial, Helvetica, sans-serif">
+<title>The program runs in the engine, the framers make the bits, the pin mux connects the pads.</title>
+<rect width="1000" height="452" fill="#fff"/>
+<rect x="4" y="110" width="92" height="80" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="50.0" y="156.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Host</text>
+<rect x="136" y="110" width="104" height="80" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="188.0" y="145.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Bus</text>
+<text x="188.0" y="167.3" font-size="15" text-anchor="middle" fill="#111111">decoder</text>
+<rect x="290" y="12" width="130" height="76" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="355.0" y="45.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Settings</text>
+<text x="355.0" y="67.3" font-size="15" text-anchor="middle" fill="#111111">registers</text>
+<rect x="290" y="110" width="130" height="76" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="355.0" y="143.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Program</text>
+<text x="355.0" y="165.3" font-size="15" text-anchor="middle" fill="#111111">memory</text>
+<rect x="290" y="208" width="130" height="76" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="355.0" y="241.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Message</text>
+<text x="355.0" y="263.3" font-size="15" text-anchor="middle" fill="#111111">buffer</text>
+<rect x="480" y="88" width="150" height="124" rx="0" fill="#e4e4e4" stroke="#111111" stroke-width="1.5"/>
+<text x="555.0" y="146.7" font-size="22" text-anchor="middle" fill="#111111" font-weight="bold">Engine</text>
+<text x="555.0" y="168.7" font-size="15" text-anchor="middle" fill="#111111">step decoder</text>
+<rect x="700" y="12" width="120" height="76" rx="0" fill="#e4e4e4" stroke="#111111" stroke-width="1.5"/>
+<text x="760.0" y="56.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Tx framer</text>
+<rect x="700" y="208" width="120" height="76" rx="0" fill="#e4e4e4" stroke="#111111" stroke-width="1.5"/>
+<text x="760.0" y="252.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Rx framer</text>
+<rect x="715" y="124" width="90" height="48" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="760.0" y="153.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">CRC</text>
+<rect x="862" y="42" width="84" height="60" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="904.0" y="65.9" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Clock, CS</text>
+<text x="904.0" y="87.9" font-size="15" text-anchor="middle" fill="#111111">arbiters</text>
+<rect x="900" y="124" width="96" height="160" rx="0" fill="#e4e4e4" stroke="#111111" stroke-width="1.5"/>
+<text x="948.0" y="199.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Pin mux</text>
+<text x="948.0" y="221.3" font-size="15" text-anchor="middle" fill="#111111">12 pads</text>
+<polyline points="96,150 136,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="136.0,150.0 124.0,144.5 124.0,155.5" fill="#111111"/>
+<polyline points="136,150 96,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="96.0,150.0 108.0,155.5 108.0,144.5" fill="#111111"/>
+<polyline points="240,150 290,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="290.0,150.0 278.0,144.5 278.0,155.5" fill="#111111"/>
+<polyline points="254,150 254,50 290,50" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="290.0,50.0 278.0,44.5 278.0,55.5" fill="#111111"/>
+<polyline points="290,246 254,246" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="254.0,246.0 266.0,251.5 266.0,240.5" fill="#111111"/>
+<polyline points="254,246 290,246" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="290.0,246.0 278.0,240.5 278.0,251.5" fill="#111111"/>
+<polyline points="254,150 254,246" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polyline points="420,150 480,150" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="480.0,150.0 468.0,144.5 468.0,155.5" fill="#111111"/>
+<polyline points="420,246 456,246" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="456.0,246.0 444.0,240.5 444.0,251.5" fill="#111111"/>
+<polyline points="456,246 420,246" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="420.0,246.0 432.0,251.5 432.0,240.5" fill="#111111"/>
+<polyline points="456,246 456,190 480,190" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="480.0,190.0 468.0,184.5 468.0,195.5" fill="#111111"/>
+<polyline points="420,50 700,50" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="700.0,50.0 688.0,44.5 688.0,55.5" fill="#111111"/>
+<text x="555" y="40" font-size="15" text-anchor="middle" fill="#666666">how a bit looks</text>
+<polyline points="630,120 665,120 665,72 700,72" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="700.0,72.0 688.0,66.5 688.0,77.5" fill="#111111"/>
+<polyline points="700,246 665,246 665,180 630,180" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="630.0,180.0 642.0,185.5 642.0,174.5" fill="#111111"/>
+<polyline points="760,88 760,124" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="760.0,124.0 765.5,112.0 754.5,112.0" fill="#111111"/>
+<polyline points="760,124 760,88" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="760.0,88.0 754.5,100.0 765.5,100.0" fill="#111111"/>
+<polyline points="760,208 760,172" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="760.0,172.0 754.5,184.0 765.5,184.0" fill="#111111"/>
+<polyline points="820,26 976,26 976,124" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="976.0,124.0 981.5,112.0 970.5,112.0" fill="#111111"/>
+<polyline points="820,64 862,64" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="862.0,64.0 850.0,58.5 850.0,69.5" fill="#111111"/>
+<polyline points="922,102 922,124" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="922.0,124.0 927.5,112.0 916.5,112.0" fill="#111111"/>
+<polyline points="900,246 820,246" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="820.0,246.0 832.0,251.5 832.0,240.5" fill="#111111"/>
+<rect x="290" y="362" width="130" height="76" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="355.0" y="395.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Interrupts</text>
+<text x="355.0" y="417.3" font-size="15" text-anchor="middle" fill="#111111">16 events</text>
+<rect x="480" y="362" width="150" height="76" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="555.0" y="395.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Supervisor</text>
+<text x="555.0" y="417.3" font-size="15" text-anchor="middle" fill="#111111">run, halt, step</text>
+<rect x="700" y="362" width="120" height="76" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="760.0" y="395.3" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Baud rate</text>
+<text x="760.0" y="417.3" font-size="15" text-anchor="middle" fill="#111111">generator</text>
+<polyline points="555,362 555,212" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="555.0,212.0 549.5,224.0 560.5,224.0" fill="#111111"/>
+<polyline points="290,400 50,400 50,190" fill="none" stroke="#111111" stroke-width="1.8"/>
+<polygon points="50.0,190.0 44.5,202.0 55.5,202.0" fill="#111111"/>
+<text x="170" y="390" font-size="15" text-anchor="middle" fill="#666666">interrupt</text>
+<polyline points="820,400 842,400 842,80 820,80" fill="none" stroke="#b3261e" stroke-width="2"/>
+<polygon points="820.0,80.0 832.0,85.5 832.0,74.5" fill="#b3261e"/>
+<polyline points="842,268 820,268" fill="none" stroke="#b3261e" stroke-width="2"/>
+<polygon points="820.0,268.0 832.0,273.5 832.0,262.5" fill="#b3261e"/>
+<text x="854" y="350" font-size="16" text-anchor="start" fill="#b3261e">tick</text>
+</svg>

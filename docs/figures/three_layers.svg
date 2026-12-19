@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="272" viewBox="0 0 1000 272" font-family="Arial, Helvetica, sans-serif">
+<title>Each layer does only what the one below can not.</title>
+<rect width="1000" height="272" fill="#fff"/>
+<rect x="130" y="6" width="170" height="60" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="215.0" y="43.0" font-size="20" text-anchor="middle" fill="#111111" font-weight="bold">Program</text>
+<text x="340" y="43" font-size="19" text-anchor="start" fill="#111111">which frames, in what order, and decisions</text>
+<polyline points="215,66 215,106" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="215.0,106.0 220.5,94.0 209.5,94.0" fill="#111111"/>
+<polyline points="215,106 215,66" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="215.0,66.0 209.5,78.0 220.5,78.0" fill="#111111"/>
+<rect x="130" y="106" width="170" height="60" rx="0" fill="#e4e4e4" stroke="#111111" stroke-width="1.5"/>
+<text x="215.0" y="143.0" font-size="20" text-anchor="middle" fill="#111111" font-weight="bold">Framers</text>
+<text x="340" y="143" font-size="19" text-anchor="start" fill="#111111">every bit: timing, coding, parity, CRC</text>
+<polyline points="215,166 215,206" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="215.0,206.0 220.5,194.0 209.5,194.0" fill="#111111"/>
+<polyline points="215,206 215,166" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="215.0,166.0 209.5,178.0 220.5,178.0" fill="#111111"/>
+<rect x="130" y="206" width="170" height="60" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.5"/>
+<text x="215.0" y="243.0" font-size="20" text-anchor="middle" fill="#111111" font-weight="bold">Pins</text>
+<text x="340" y="243" font-size="19" text-anchor="start" fill="#111111">which pad, and how it is driven</text>
+</svg>

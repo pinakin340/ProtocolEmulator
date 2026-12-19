@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Arial, Helvetica, sans-serif">
+<title>Four moments describe a bit.</title>
+<rect width="1000" height="300" fill="#fff"/>
+<text x="10" y="104" font-size="17" text-anchor="start" fill="#111111">Data</text>
+<text x="10" y="184" font-size="17" text-anchor="start" fill="#111111">Clock</text>
+<polyline points="120,40 120,22" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="173,40 173,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="226,40 226,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="279,40 279,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="332,40 332,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="385,40 385,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="438,40 438,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="491,40 491,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="544,40 544,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="597,40 597,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="650,40 650,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="703,40 703,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="756,40 756,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="809,40 809,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="862,40 862,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="915,40 915,30" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="968,40 968,22" fill="none" stroke="#111111" stroke-width="1.3"/>
+<polyline points="120,40 968,40" fill="none" stroke="#111111" stroke-width="1.3"/>
+<text x="10" y="40" font-size="17" text-anchor="start" fill="#111111">Ticks</text>
+<polyline points="120,118 226,118 226,78 968,78" fill="none" stroke="#111111" stroke-width="2.6"/>
+<polyline points="120,198 438,198 438,158 756,158 756,198 968,198" fill="none" stroke="#808080" stroke-width="2.6"/>
+<polyline points="226,40 226,222" fill="none" stroke="#999999" stroke-width="1.3" stroke-dasharray="3 4"/>
+<text x="226" y="246" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">data changes</text>
+<text x="226" y="270" font-size="16" text-anchor="middle" fill="#111111">dout_t</text>
+<polyline points="438,40 438,222" fill="none" stroke="#999999" stroke-width="1.3" stroke-dasharray="3 4"/>
+<text x="438" y="246" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">clock starts</text>
+<text x="438" y="270" font-size="16" text-anchor="middle" fill="#111111">cka_t</text>
+<polyline points="597,40 597,222" fill="none" stroke="#b3261e" stroke-width="1.3" stroke-dasharray="3 4"/>
+<text x="597" y="246" font-size="18" text-anchor="middle" fill="#b3261e" font-weight="bold">sample</text>
+<text x="597" y="270" font-size="16" text-anchor="middle" fill="#b3261e">samp_t</text>
+<polyline points="756,40 756,222" fill="none" stroke="#999999" stroke-width="1.3" stroke-dasharray="3 4"/>
+<text x="756" y="246" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">clock ends</text>
+<text x="756" y="270" font-size="16" text-anchor="middle" fill="#111111">cki_t</text>
+<text x="968" y="292" font-size="15" text-anchor="end" fill="#666666">one bit = CELL ticks</text>
+</svg>

@@ -1,0 +1,67 @@
+# Tiny Tapeout project information
+project:
+  title:        "Programmable Protocol Emulator"
+  author:       "pinakin340"
+  discord:      ""
+  description:  "One small engine that speaks UART, SPI, I2C, low-speed USB and others from a 128-word program"
+  language:     "Verilog"
+  clock_hz:     60000000
+
+  # A single tile is about 202x155 uM.
+  tiles: "8x4"
+
+  top_module:  "tt_um_pinakin340_protocol_emulator"
+
+  # Generated from the workspace by scripts/asic/export_submission.sh; also listed in test/Makefile.
+  source_files:
+    - "baud_rate_gen.v"
+    - "wb_bus_decoder.v"
+    - "system_supervisor.v"
+    - "irq_aggregator.v"
+    - "proto_cfg_regs.v"
+    - "prog_mem.v"
+    - "crc_unit.v"
+    - "tx_framer.v"
+    - "rx_framer.v"
+    - "msg_buffer.v"
+    - "clk_out_arbiter.v"
+    - "cs_arbiter.v"
+    - "pin_mux.v"
+    - "step_decoder.v"
+    - "protocol_emulator_top.v"
+    - "spi_wb_bridge.v"
+    - "tt_um_pinakin340_protocol_emulator.v"
+
+pinout:
+  # Inputs
+  ui[0]: "Host SPI SCK"
+  ui[1]: "Host SPI CS_n"
+  ui[2]: "Host SPI MOSI"
+  ui[3]: ""
+  ui[4]: "PAD8 input"
+  ui[5]: "PAD9 input"
+  ui[6]: "PAD10 input"
+  ui[7]: "PAD11 input"
+
+  # Outputs
+  uo[0]: "Host SPI MISO"
+  uo[1]: "IRQ"
+  uo[2]: "Engine running"
+  uo[3]: "Engine fault"
+  uo[4]: "PAD8 output"
+  uo[5]: "PAD9 output"
+  uo[6]: "PAD10 output"
+  uo[7]: "PAD11 output"
+
+  # Bidirectional pins
+  uio[0]: "PAD0"
+  uio[1]: "PAD1"
+  uio[2]: "PAD2"
+  uio[3]: "PAD3"
+  uio[4]: "PAD4"
+  uio[5]: "PAD5"
+  uio[6]: "PAD6"
+  uio[7]: "PAD7"
+
+# Do not change!
+yaml_version: 6
